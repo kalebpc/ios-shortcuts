@@ -16,6 +16,5 @@
 - Target this shortcut using a daily automation to automatically save inputs to data.csv
 ### Average calories lib - https://www.icloud.com/shortcuts/3722dfcd6f94463db136fc3061b5723e
 - Storage lib runs this for averaging calories from data.csv
----
 ### Weekly report - https://www.icloud.com/shortcuts/ff5b5d3a9b214fa8af97f210cfc3a9c3
 - Optional for moving last input in data.csv to a Numbers file.
