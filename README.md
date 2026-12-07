@@ -1,5 +1,8 @@
 # ios-shortcuts
 
+## Shazam Music Discovery
+### Shazam - https://www.icloud.com/shortcuts/ebedfaa7373b42f188ab6d0edfe711c1
+
 ## Track Calories and Weight
 ### TCAW 2.0 and 3 support lib shortcuts. 4 Shortcuts that make one app.
 ### TCAW 2.0 - https://www.icloud.com/shortcuts/2e6b6c7c8e224b0c9eb87d3999fa4021
