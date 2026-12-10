@@ -14,13 +14,26 @@
 
 ## Track Calories and Weight
 ### TCAW 2.0 and 3 support lib shortcuts. 4 Shortcuts that make one app.
-### [TCAW 2.0](https://www.icloud.com/shortcuts/2e6b6c7c8e224b0c9eb87d3999fa4021)
+
+Version 2.1 Dec 10, 2026
+
+- Added dynamic item creation for main menu
+
+What this means:
+  - Can now add new metric to track by adding entry to `Main Menu Dictionary` below
+
+Minor modifications:
+- Added confirmation sound when metadata is stored to file
+- Added support shortcuts dictionary
+- Added Get Text from input under menu selected item
+
+### [TCAW 2.0](https://www.icloud.com/shortcuts/b0e03ec0dd4a4376a603dd3666684a2e)
 - Main shortcut
-### [Sub menu lib](https://www.icloud.com/shortcuts/54f2ac65572047c39d09b949e16657aa)
+### [Sub menu lib](https://www.icloud.com/shortcuts/4a215ed0587842e7a6c3c4bd39bba8d6)
 - Support shortcut to run sub menu
-### [Storage lib](https://www.icloud.com/shortcuts/acc4cf8d9b7b463a9f95e16c2f346df3)
+### [Storage lib](https://www.icloud.com/shortcuts/0c3354f5aa52455682d67bd1b3bdf14b)
 - Target this shortcut using a daily automation to automatically save inputs to data.csv
-### [Average calories lib](https://www.icloud.com/shortcuts/3722dfcd6f94463db136fc3061b5723e)
+### [Average calories lib](https://www.icloud.com/shortcuts/6bf1e0df19f2497ba2d72a181bda9aa7)
 - Storage lib runs this for averaging calories from data.csv
 ### [Weekly report](https://www.icloud.com/shortcuts/ff5b5d3a9b214fa8af97f210cfc3a9c3)
 - Optional for moving last input in data.csv to a Numbers file.
