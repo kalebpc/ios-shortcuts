@@ -1,9 +1,9 @@
 # ios-shortcuts
 
 ## Audio
-### [Shazam](https://www.icloud.com/shortcuts/ebedfaa7373b42f188ab6d0edfe711c1)
+### [Shazam](https://www.icloud.com/shortcuts/5ed555adc79942bb898326e653010937)
 - Shazam Music Discovery
-### [Audio Ripper](https://www.icloud.com/shortcuts/3bcb96b45d28471f9fc5e0743f977bd4)
+### [Audio Ripper](https://www.icloud.com/shortcuts/1d43d97c49b5469aab3cc02624fe221b)
 
 ## Image
 ### [Pixelate Image](https://www.icloud.com/shortcuts/8aa59f010ee04cfea31a698663a40254)
