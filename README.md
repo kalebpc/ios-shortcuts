@@ -29,11 +29,15 @@ Minor modifications:
 
 ### [TCAW 2.0](https://www.icloud.com/shortcuts/b0e03ec0dd4a4376a603dd3666684a2e)
 - Main shortcut
-### [Sub menu lib](https://www.icloud.com/shortcuts/4a215ed0587842e7a6c3c4bd39bba8d6)
-- Support shortcut to run sub menu
-### [Storage lib](https://www.icloud.com/shortcuts/0c3354f5aa52455682d67bd1b3bdf14b)
+### [Sub menu lib](https://www.icloud.com/shortcuts/4a215ed0587842e7a6c3c4bd39bba8d6) *Required
+- Run by TCAW 2.0 for submenu
+### [Storage lib](https://www.icloud.com/shortcuts/0c3354f5aa52455682d67bd1b3bdf14b) *Required
 - Target this shortcut using a daily automation to automatically save inputs to data.csv
-### [Average calories lib](https://www.icloud.com/shortcuts/6bf1e0df19f2497ba2d72a181bda9aa7)
-- Storage lib runs this for averaging calories from data.csv
-### [Weekly report](https://www.icloud.com/shortcuts/ff5b5d3a9b214fa8af97f210cfc3a9c3)
+- Not directly run from TCAW 2.0
+### [Average calories lib](https://www.icloud.com/shortcuts/6bf1e0df19f2497ba2d72a181bda9aa7) *Required
+- Run by Storage lib for averaging calories from data.csv
+### [Weekly report](https://www.icloud.com/shortcuts/ff5b5d3a9b214fa8af97f210cfc3a9c3) *Optional
 - Optional for moving last input in data.csv to a Numbers file.
+
+*Required: TCAW 2.0 will not fully function as expected.
+*Optional: Numbers file will have to be manually created to use. Not run by other shortcuts.
