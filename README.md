@@ -11,6 +11,9 @@
 ### [Strip Metadata](https://www.icloud.com/shortcuts/130a53a2f01d47a18d9c11ea9c2095d0)
 ### [Base64 Menu Icon](https://www.icloud.com/shortcuts/fe41b2ca59fe46a2812bd56baf893d94)
 - Convert image to format for use in shortcut menu icon
+### [Create Note From Picture(s)](https://www.icloud.com/shortcuts/aa5cd6003ac64a29a03c01990913fa8c)
+### [Create Note From Video](https://www.icloud.com/shortcuts/9f6782cc327e418684235f64a5f857b4)
+
 
 ## Track Calories and Weight
 ### TCAW 2.0 and 3 support lib shortcuts. 4 Shortcuts that make one app.
