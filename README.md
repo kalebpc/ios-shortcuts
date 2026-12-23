@@ -1,5 +1,8 @@
 # ios-shortcuts
 
+## Web / Barcode
+### [Correct UPC Check Digit](https://www.icloud.com/shortcuts/74b661f71b21465383f6ad7ee331a74d)
+
 ## Audio
 ### [Shazam](https://www.icloud.com/shortcuts/5ed555adc79942bb898326e653010937)
 - Shazam Music Discovery
